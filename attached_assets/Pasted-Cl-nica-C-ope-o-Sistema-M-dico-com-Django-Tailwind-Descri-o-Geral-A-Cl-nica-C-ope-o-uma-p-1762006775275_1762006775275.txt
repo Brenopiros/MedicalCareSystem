@@ -1,0 +1,140 @@
+Clínica Cãopeão — Sistema Médico com Django + Tailwind
+💡 Descrição Geral
+
+A Clínica Cãopeão é uma plataforma médica completa desenvolvida com Django (Python) e Tailwind CSS, unificando médicos, pacientes e administradores em um ambiente digital limpo, profissional e totalmente responsivo.
+
+O design segue o estilo branco e azul do template Insove Medical Healthcare, adaptado para Tailwind e otimizado para uso no Replit.
+
+⚙️ Arquitetura do Sistema
+
+O projeto Django contém 6 aplicativos principais, cada um responsável por uma funcionalidade do sistema:
+
+🔐 1. Accounts (Usuários e Autenticação)
+
+Login, cadastro e recuperação de senha.
+
+Perfis personalizados (médico, paciente, administrador).
+
+Sistema de permissões com redirecionamento automático.
+
+👩‍⚕️ 2. Doctors (Médicos)
+
+Dashboard com agenda e próximos atendimentos.
+
+Prontuário e histórico de pacientes.
+
+Registro de consultas, diagnósticos e prescrições.
+
+Definição de horários disponíveis para consulta.
+
+👨‍🦰 3. Patients (Pacientes)
+
+Visualização de consultas e resultados de exames.
+
+Agendamento de novas consultas.
+
+Acesso ao chat com o médico.
+
+Notificações de lembretes e atualizações.
+
+📅 4. Appointments (Agendamentos)
+
+Sistema de marcação de consultas.
+
+Calendário interativo com horários disponíveis.
+
+Confirmações e cancelamentos automáticos.
+
+Painel de gerenciamento de consultas.
+
+💬 5. Chat (Médico ↔ Paciente)
+
+Comunicação em tempo real via WebSocket.
+
+Histórico de mensagens.
+
+Interface minimalista (branca e azul).
+
+📊 6. Dashboard (Administrador)
+
+Estatísticas gerais e relatórios.
+
+Controle de médicos, pacientes e consultas.
+
+Gerenciamento de permissões e configurações.
+
+Painel visual com gráficos e métricas.
+
+🎨 Design e Estilo
+
+Base visual: Insove Medical Healthcare (Figma).
+
+Cores principais:
+
+Branco #FFFFFF
+
+Azul principal #2563EB
+
+Azul escuro #1E40AF
+
+Fundo claro #F5F8FB
+
+Tipografia: Inter / Poppins / Nunito Sans.
+
+Design responsivo: Desktop, Tablet e Mobile.
+
+Componentes: Botões arredondados, cards limpos, formulários com sombras suaves.
+
+🧰 Tecnologias Utilizadas
+
+🐍 Backend: Django 5.x
+
+🎨 Frontend: Tailwind CSS
+
+💾 Banco de Dados: SQLite (padrão, expansível para PostgreSQL)
+
+💬 Chat: Django Channels (WebSockets)
+
+📊 Administração: Django Admin
+
+🎨 Design Template: Insove Medical Healthcare (adaptado)
+
+📋 Principais Páginas
+
+🏠 Landing Page — Apresentação da clínica, CTA e botões de login/cadastro.
+
+🔑 Login e Cadastro — Interface simples e centralizada com validação segura.
+
+👩‍🦰 Painel do Paciente — Consultas, chat e histórico médico.
+
+👨‍⚕️ Painel do Médico — Agenda, prontuários e controle de pacientes.
+
+🧭 Painel Administrativo — Estatísticas e controle completo da clínica.
+
+🔐 Funcionalidades Extras
+
+Controle de permissões por tipo de usuário.
+
+Notificações internas e lembretes.
+
+Sistema de disponibilidade médica.
+
+Histórico de chat e consultas.
+
+Layout 100% responsivo com Tailwind.
+
+🎯 Objetivo Final
+
+Criar uma plataforma clínica moderna, eficiente e visualmente agradável, com:
+
+Login seguro,
+
+Chat médico-paciente,
+
+Painel administrativo completo,
+
+E sistema de agendamento inteligente.
+
+💙 Estilo visual: Limpo, profissional e moderno.
+📱 Responsividade total: Desktop, Tablet e Mobile.
+⚡ Base pronta para expansão futura (exames, receitas, IA médica)
